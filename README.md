@@ -6,6 +6,9 @@
   <a href="https://www.youtube.com/@maiarunshekharhu" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-@maiarunshekharhu-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" />
   </a>
+  <a href="https://arunshekhar.me" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-arunshekhar.me-blue?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio Website" />
+</a>
   <a href="https://buymeacoffee.com/arunshekhar" target="_blank">
     <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
   </a>
