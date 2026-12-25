@@ -19,3 +19,9 @@
     <img src="https://img.shields.io/github/followers/arun9557?color=0ea5e9&logoColor=white&logo=github&style=for-the-badge" alt="GitHub Followers" />
   </a>
 </p>
+
+
+
+
+<img width="480" height="473" alt="ImBackGoldenStateWarriorsGIFbyNBA" src="https://github.com/user-attachments/assets/43578177-1077-4688-9903-5a4be81039e3" />
+
