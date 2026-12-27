@@ -23,5 +23,5 @@
 
 
 
-<img width="480" height="473" alt="ImBackGoldenStateWarriorsGIFbyNBA" src="https://github.com/user-attachments/assets/43578177-1077-4688-9903-5a4be81039e3" />
 
+<img width="384" height="480" alt="StaringIntoCameraBalaGIF (2)" src="https://github.com/user-attachments/assets/8ffb4f5a-2b61-451d-a774-4b1c90a07f66" />
