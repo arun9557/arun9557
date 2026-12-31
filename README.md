@@ -21,7 +21,8 @@
 </p>
 
 
+<img width="480" height="472" alt="SpaceWorldGIF" src="https://github.com/user-attachments/assets/2bbe7aeb-2d5a-45ca-a5d9-bc75311d9df3" />
 
 
 
-<img width="384" height="480" alt="StaringIntoCameraBalaGIF (2)" src="https://github.com/user-attachments/assets/8ffb4f5a-2b61-451d-a774-4b1c90a07f66" />
+
